@@ -64,7 +64,7 @@
     "eslint-plugin-unused-imports": "^4.1.4",
     "jsdom": "^25.0.1",
     "markdown-link-extractor": "^4.0.3",
-    "nx": "22.5.1",
+    "nx": "22.7.10",
     "prettier": "^3.8.0",
     "publint": "^0.3.16",
     "react": "^19.2.3",
@@ -78,8 +78,8 @@
     "typescript57": "npm:typescript@5.7",
     "typescript58": "npm:typescript@5.8",
     "typescript59": "npm:typescript@5.9",
-    "vite": "^8.0.0",
-    "vitest": "^4.0.17"
+    "vite": "^8.1.6",
+    "vitest": "^4.1.11"
   },
   "pnpm": {
     "overrides": {
