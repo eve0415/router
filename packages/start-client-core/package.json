@@ -85,7 +85,7 @@
     "@tanstack/router-core": "workspace:*",
     "@tanstack/start-fn-stubs": "workspace:*",
     "@tanstack/start-storage-context": "workspace:*",
-    "seroval": "^1.4.2"
+    "seroval": "^1.6.11"
   },
   "devDependencies": {
     "@tanstack/intent": "^0.0.14",
